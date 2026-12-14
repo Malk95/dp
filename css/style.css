@@ -40,15 +40,3 @@ body{font-family:Rubik,Roboto,Arial,sans-serif;color:#111}
 .play{background:var(--b);color:#fff;border-radius:50%;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
 .lesson{background:#fff;border-color:#cfdcf3!important}
 .pick{width:200px;height:200px;border-radius:50%;background:#d6d6d6 center/cover;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:3rem;color:#777;margin:auto}
-
-.thumb{flex:0 0 120px;width:120px;min-height:150px;object-fit:cover;border-radius:10px}
-.t{color:#111;text-decoration:none}.t:hover{color:var(--b)}
-.scroller.grid{flex-wrap:wrap;overflow:visible}.grid .dpcard{flex:1 1 420px}
-.av{width:44px;height:44px;border-radius:50%;object-fit:cover;background:var(--b);color:#fff;display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px}
-.who{display:flex;align-items:center;gap:10px}.who.on{background:var(--l)}
-.avatar{object-fit:cover}.banner{background:url(../images/banner.jpg) center/cover;height:230px}
-.cbox{background:var(--l);border-radius:20px;padding:24px;display:flex;gap:24px;flex-wrap:wrap}
-.cbox img{width:240px;height:200px;object-fit:cover;border-radius:12px}
-.play{background:var(--b);color:#fff;border-radius:50%;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font-size:12px}
-.lesson{background:#fff;border-color:#cfdcf3!important}
-.pick{width:200px;height:200px;border-radius:50%;background:#d6d6d6 center/cover;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:3rem;color:#777;margin:auto}
